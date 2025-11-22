@@ -1,0 +1,428 @@
+[
+  {
+    "nome": "Seleção Brasileira",
+    "descricao": "A seleção Brasileira representa o Brasil.",
+    "ano": 1914,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Brasileira_de_Futebol"
+  },
+  {
+    "nome": "Seleção Alemã",
+    "descricao": "A Seleção Alemã de Futebol é uma das seleções de futebol mais bem sucedidas do mundo, representando a Alemanha.",
+    "ano": 1908,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Alem%C3%A3_de_Futebol"
+  },
+  {
+    "nome": "Seleção Argentina",
+    "descricao": "A Seleção Argentina de Futebol representa a Argentina nas competições de futebol da CONMEBOL e FIFA.",
+    "ano": 1902,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Argentina_de_Futebol"
+  },
+  {
+    "nome": "Seleção Australiana",
+    "descricao": "A Seleção Australiana de Futebol representa a Austrália nas competições de futebol da AFC e FIFA.",
+    "ano": 1922,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Australiana_de_Futebol"
+  },
+  {
+    "nome": "Seleção Belga",
+    "descricao": "A Seleção Belga de Futebol, apelidada de 'Diabos Vermelhos', representa a Bélgica no futebol internacional.",
+    "ano": 1904,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Belga_de_Futebol"
+  },
+  {
+    "nome": "Seleção Camaronesa",
+    "descricao": "A Seleção Camaronesa de Futebol representa os Camarões nas competições de futebol da CAF e FIFA.",
+    "ano": 1959,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Camaronesa_de_Futebol"
+  },
+  {
+    "nome": "Seleção Canadense",
+    "descricao": "A Seleção Canadense de Futebol representa o Canadá nas competições de futebol da CONCACAF e FIFA.",
+    "ano": 1912,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Canadense_de_Futebol"
+  },
+  {
+    "nome": "Seleção Chilena",
+    "descricao": "A Seleção Chilena de Futebol, conhecida como 'La Roja', representa o Chile nas competições de futebol da CONMEBOL e FIFA.",
+    "ano": 1910,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Chilena_de_Futebol"
+  },
+  {
+    "nome": "Seleção Chinesa",
+    "descricao": "A Seleção Chinesa de Futebol representa a República Popular da China nas competições de futebol da AFC e FIFA.",
+    "ano": 1924,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Chinesa_de_Futebol"
+  },
+  {
+    "nome": "Seleção Costarriquenha",
+    "descricao": "A Seleção Costarriquenha de Futebol representa a Costa Rica nas competições de futebol da CONCACAF e FIFA.",
+    "ano": 1921,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Costarriquenha_de_Futebol"
+  },
+  {
+    "nome": "Seleção Croata",
+    "descricao": "A Seleção Croata de Futebol representa a Croácia nas competições de futebol e é controlada pela Federação Croata de Futebol.",
+    "ano": 1991,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Croata_de_Futebol"
+  },
+  {
+    "nome": "Seleção da Irlanda",
+    "descricao": "A Seleção Irlandesa de Futebol representa a República da Irlanda no futebol internacional.",
+    "ano": 1921,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Irlandesa_de_Futebol"
+  },
+  {
+    "nome": "Seleção Dinamarquesa",
+    "descricao": "A Seleção Dinamarquesa de Futebol representa a Dinamarca nas competições internacionais de futebol.",
+    "ano": 1908,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Dinamarquesa_de_Futebol"
+  },
+  {
+    "nome": "Seleção Egípcia",
+    "descricao": "A Seleção Egípcia de Futebol representa o Egito nas competições de futebol da CAF e FIFA.",
+    "ano": 1921,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Eg%C3%ADpcia_de_Futebol"
+  },
+  {
+    "nome": "Seleção Equatoriana",
+    "descricao": "A Seleção Equatoriana de Futebol representa o Equador nas competições de futebol da CONMEBOL e FIFA.",
+    "ano": 1925,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Equatoriana_de_Futebol"
+  },
+  {
+    "nome": "Seleção Escocesa",
+    "descricao": "A Seleção Escocesa de Futebol representa a Escócia no futebol internacional.",
+    "ano": 1873,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Escocesa_de_Futebol"
+  },
+  {
+    "nome": "Seleção Espanhola",
+    "descricao": "A Seleção Espanhola de Futebol, conhecida como La Furia Roja, representa a Espanha nas competições internacionais de futebol.",
+    "ano": 1920,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Espanhola_de_Futebol"
+  },
+  {
+    "nome": "Seleção Estadunidense",
+    "descricao": "A Seleção de Futebol dos Estados Unidos representa os Estados Unidos nas competições de futebol da CONCACAF e FIFA.",
+    "ano": 1913,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_de_Futebol_dos_Estados_Unidos"
+  },
+  {
+    "nome": "Seleção Francesa",
+    "descricao": "A Seleção Francesa de Futebol, apelidada de Les Bleus, representa a França no futebol internacional.",
+    "ano": 1904,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Francesa_de_Futebol"
+  },
+  {
+    "nome": "Seleção Galesa",
+    "descricao": "A Seleção Galesa de Futebol representa o País de Gales no futebol internacional.",
+    "ano": 1876,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Galesa_de_Futebol"
+  },
+  {
+    "nome": "Seleção Ganense",
+    "descricao": "A Seleção Ganense de Futebol representa Gana nas competições de futebol da CAF e FIFA.",
+    "ano": 1957,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Ganense_de_Futebol"
+  },
+  {
+    "nome": "Seleção Grega",
+    "descricao": "A Seleção Grega de Futebol representa a Grécia nas competições de futebol da UEFA e FIFA.",
+    "ano": 1926,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Grega_de_Futebol"
+  },
+  {
+    "nome": "Seleção Hondurenha",
+    "descricao": "A Seleção Hondurenha de Futebol representa Honduras nas competições de futebol da CONCACAF e FIFA.",
+    "ano": 1921,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Hondurenha_de_Futebol"
+  },
+  {
+    "nome": "Seleção Húngara",
+    "descricao": "A Seleção Húngara de Futebol representa a Hungria nas competições de futebol da UEFA e FIFA.",
+    "ano": 1901,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_H%C3%BAngara_de_Futebol"
+  },
+  {
+    "nome": "Seleção Inglesa",
+    "descricao": "A Seleção Inglesa de Futebol representa a Inglaterra no futebol internacional e é controlada pela The Football Association.",
+    "ano": 1872,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Inglesa_de_Futebol"
+  },
+  {
+    "nome": "Seleção Iraniana",
+    "descricao": "A Seleção Iraniana de Futebol representa o Irã nas competições de futebol da AFC e FIFA.",
+    "ano": 1920,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Iraniana_de_Futebol"
+  },
+  {
+    "nome": "Seleção Italiana",
+    "descricao": "A Seleção Italiana de Futebol, conhecida como Azzurri, representa a Itália nas competições de futebol.",
+    "ano": 1910,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Italiana_de_Futebol"
+  },
+  {
+    "nome": "Seleção Japonesa",
+    "descricao": "A Seleção Japonesa de Futebol, conhecida como 'Samurais Azuis', representa o Japão no futebol internacional.",
+    "ano": 1921,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Japonesa_de_Futebol"
+  },
+  {
+    "nome": "Seleção Marroquina",
+    "descricao": "A Seleção Marroquina de Futebol representa o Marrocos nas competições de futebol da CAF e FIFA.",
+    "ano": 1955,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Marroquina_de_Futebol"
+  },
+  {
+    "nome": "Seleção Mexicana",
+    "descricao": "A Seleção Mexicana de Futebol representa o México nas competições de futebol da CONCACAF e FIFA.",
+    "ano": 1923,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Mexicana_de_Futebol"
+  },
+  {
+    "nome": "Seleção Nigeriana",
+    "descricao": "A Seleção Nigeriana de Futebol representa a Nigéria nas competições de futebol da CAF e FIFA.",
+    "ano": 1949,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Nigeriana_de_Futebol"
+  },
+  {
+    "nome": "Seleção Norte-Irlandesa",
+    "descricao": "A Seleção Norte-Irlandesa de Futebol representa a Irlanda do Norte no futebol internacional.",
+    "ano": 1880,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Norte-Irlandesa_de_Futebol"
+  },
+  {
+    "nome": "Seleção Norueguesa",
+    "descricao": "A Seleção Norueguesa de Futebol representa a Noruega nas competições de futebol da UEFA e FIFA.",
+    "ano": 1902,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Norueguesa_de_Futebol"
+  },
+  {
+    "nome": "Seleção Paraguaia",
+    "descricao": "A Seleção Paraguaia de Futebol representa o Paraguai nas competições de futebol da CONMEBOL e FIFA.",
+    "ano": 1906,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Paraguaia_de_Futebol"
+  },
+  {
+    "nome": "Seleção Peruana",
+    "descricao": "A Seleção Peruana de Futebol representa o Peru nas competições de futebol da CONMEBOL e FIFA.",
+    "ano": 1922,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Peruana_de_Futebol"
+  },
+  {
+    "nome": "Seleção Polonesa",
+    "descricao": "A Seleção Polonesa de Futebol representa a Polônia nas competições de futebol da UEFA e FIFA.",
+    "ano": 1919,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Polonesa_de_Futebol"
+  },
+  {
+    "nome": "Seleção Portuguesa",
+    "descricao": "A Seleção Portuguesa de Futebol, conhecida como A Seleção das Quinas, representa Portugal no futebol.",
+    "ano": 1921,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Portuguesa_de_Futebol"
+  },
+  {
+    "nome": "Seleção Romena",
+    "descricao": "A Seleção Romena de Futebol representa a Romênia nas competições de futebol da UEFA e FIFA.",
+    "ano": 1909,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Romena_de_Futebol"
+  },
+  {
+    "nome": "Seleção Russa",
+    "descricao": "A Seleção Russa de Futebol é a sucessora da seleção da União Soviética.",
+    "ano": 1912,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Russa_de_Futebol"
+  },
+  {
+    "nome": "Seleção Saudita",
+    "descricao": "A Seleção Saudita de Futebol representa a Arábia Saudita nas competições de futebol da AFC e FIFA.",
+    "ano": 1956,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Saudita_de_Futebol"
+  },
+  {
+    "nome": "Seleção Senegalesa",
+    "descricao": "A Seleção Senegalesa de Futebol representa o Senegal nas competições de futebol da CAF e FIFA.",
+    "ano": 1960,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Senegalesa_de_Futebol"
+  },
+  {
+    "nome": "Seleção Sérvia",
+    "descricao": "A Seleção Sérvia de Futebol é a sucessora das seleções da Iugoslávia e da Sérvia e Montenegro.",
+    "ano": 1919,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_S%C3%A9rvia_de_Futebol"
+  },
+  {
+    "nome": "Seleção Sueca",
+    "descricao": "A Seleção Sueca de Futebol representa a Suécia no futebol internacional masculino.",
+    "ano": 1908,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Sueca_de_Futebol"
+  },
+  {
+    "nome": "Seleção Suíça",
+    "descricao": "A Seleção Suíça de Futebol representa a Suíça nas competições de futebol da UEFA e FIFA.",
+    "ano": 1895,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Su%C3%AD%C3%A7a_de_Futebol"
+  },
+  {
+    "nome": "Seleção Sul-Coreana",
+    "descricao": "A Seleção Sul-Coreana de Futebol representa a Coreia do Sul nas competições de futebol e é controlada pela Associação de Futebol da Coreia.",
+    "ano": 1948,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Sul-Coreana_de_Futebol"
+  },
+  {
+    "nome": "Seleção Tcheca",
+    "descricao": "A Seleção Tcheca de Futebol representa a República Tcheca e é a sucessora da seleção da Tchecoslováquia.",
+    "ano": 1901,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Tcheca_de_Futebol"
+  },
+  {
+    "nome": "Seleção Ucraniana",
+    "descricao": "A Seleção Ucraniana de Futebol representa a Ucrânia nas competições de futebol da UEFA e FIFA.",
+    "ano": 1991,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Ucraniana_de_Futebol"
+  },
+  {
+    "nome": "Seleção Uruguaia",
+    "descricao": "A Seleção Uruguaia de Futebol, apelidada de La Celeste, representa o Uruguai nas competições de futebol da CONMEBOL e FIFA.",
+    "ano": 1901,
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Uruguaia_de_Futebol"
+  },
+  {
+    "nome": "Seleção da Colômbia",
+    "descricao": "Uma das forças tradicionais da CONMEBOL, conhecida pelo seu estilo de jogo técnico e ofensivo, com participações recentes notáveis em Copas do Mundo.",
+    "ano": "1936",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Colombiana_de_Futebol"
+  },
+  {
+    "nome": "Seleção dos Países Baixos",
+    "descricao": "Conhecida como 'Laranja Mecânica', a seleção é famosa por seu futebol total e por ter chegado a várias finais de Copa do Mundo sem nunca vencer o título.",
+    "ano": "1905",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Neerlandesa_de_Futebol"
+  },
+  {
+    "nome": "Seleção da Turquia",
+    "descricao": "Força emergente na virada do século, alcançando o terceiro lugar na Copa do Mundo de 2002. Possui uma base de fãs fervorosa.",
+    "ano": "1923",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Turca_de_Futebol"
+  },
+  {
+    "nome": "Seleção da Bulgária",
+    "descricao": "Atingiu seu auge na Copa do Mundo de 1994, quando chegou às semifinais liderada por Hristo Stoichkov, sendo uma participante histórica da UEFA.",
+    "ano": "1924",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_B%C3%BAlgara_de_Futebol"
+  },
+  {
+    "nome": "Seleção da Costa do Marfim",
+    "descricao": "Uma das potências do futebol africano, apelidada de 'Os Elefantes', com presença constante em Copas do Mundo no início do século XXI.",
+    "ano": "1960",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Marfinense_de_Futebol"
+  },
+  {
+    "nome": "Seleção da Argélia",
+    "descricao": "Vencedora da Copa das Nações Africanas e conhecida por surpreender seleções europeias em Copas do Mundo, como na edição de 1982.",
+    "ano": "1962",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Argelina_de_Futebol"
+  },
+  {
+    "nome": "Seleção da Tunísia",
+    "descricao": "Frequentadora assídua da Copa do Mundo e uma das equipes mais consistentes do norte da África, sendo a primeira equipe africana a vencer um jogo em Copas.",
+    "ano": "1957",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Tunisiana_de_Futebol"
+  },
+  {
+    "nome": "Seleção da África do Sul",
+    "descricao": "Conhecida como 'Bafana Bafana', sediou a Copa do Mundo de 2010 e possui uma rica história de superação e integração no futebol global.",
+    "ano": "1991",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Sul-Africana_de_Futebol"
+  },
+  {
+    "nome": "Seleção da Áustria",
+    "descricao": "Com uma rica história no futebol europeu, incluindo o 'Wunderteam' da década de 30 e boas campanhas em Copas do Mundo antes da Segunda Guerra Mundial.",
+    "ano": "1902",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Austr%C3%ADaca_de_Futebol"
+  },
+  {
+    "nome": "Seleção da Eslováquia",
+    "descricao": "Representando uma nação estabelecida após 1993, teve sua estreia na Copa do Mundo em 2010, surpreendendo ao passar da fase de grupos.",
+    "ano": "1993",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Eslovaca_de_Futebol"
+  },
+  {
+    "nome": "Seleção da Bósnia e Herzegovina",
+    "descricao": "Uma das nações mais jovens a participar de uma Copa do Mundo, estreando no torneio de 2014 após anos de reconstrução esportiva.",
+    "ano": "1995",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_B%C3%B3snia_de_Futebol"
+  },
+  {
+    "nome": "Seleção de Israel",
+    "descricao": "Única seleção asiática (historicamente) que chegou à Copa do Mundo (1970) antes de se filiar à UEFA, onde compete atualmente.",
+    "ano": "1948",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Israelense_de_Futebol"
+  },
+  {
+    "nome": "Seleção do Panamá",
+    "descricao": "Seleção da CONCACAF que alcançou uma histórica primeira participação na Copa do Mundo em 2018, demonstrando crescimento na região.",
+    "ano": "1937",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Panamenha_de_Futebol"
+  },
+  {
+    "nome": "Seleção da Jamaica",
+    "descricao": "Conhecida como 'Reggae Boyz', fez sua única aparição na Copa do Mundo em 1998, inspirando o futebol caribenho.",
+    "ano": "1925",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Jamaicana_de_Futebol"
+  },
+  {
+    "nome": "Seleção de Trinidad e Tobago",
+    "descricao": "A menor nação a se classificar para uma Copa do Mundo (2006), superando expectativas e marcando seu lugar na história do futebol.",
+    "ano": "1908",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Trinit%C3%A1ria_de_Futebol"
+  },
+  {
+    "nome": "Seleção da Nova Zelândia",
+    "descricao": "Dominante na Oceania (OFC), participa esporadicamente da Copa do Mundo (1982 e 2010), representando o futebol da região.",
+    "ano": "1891",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Neozelandesa_de_Futebol"
+  },
+  {
+    "nome": "Seleção da Coreia do Norte",
+    "descricao": "Notável por sua surpreendente participação na Copa do Mundo de 1966, quando chegou às quartas de final, e por retornar ao torneio em 2010.",
+    "ano": "1945",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Norte-Coreana_de_Futebol"
+  },
+  {
+    "nome": "Seleção do Qatar",
+    "descricao": "Anfitriã da Copa do Mundo de 2022, a seleção investiu pesadamente em seu desenvolvimento, conquistando a Copa Asiática em 2019.",
+    "ano": "1960",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Qatari_de_Futebol"
+  },
+  {
+    "nome": "Seleção do Kuwait",
+    "descricao": "Potência histórica do futebol asiático, foi campeã da Copa da Ásia em 1980 e participou da Copa do Mundo de 1982, sendo pioneira no Golfo.",
+    "ano": "1962",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Kuwaitiana_de_Futebol"
+  },
+  {
+    "nome": "Seleção dos Emirados Árabes Unidos",
+    "descricao": "Qualificada para a Copa do Mundo de 1990, é uma das seleções do Golfo com tradição em competições asiáticas.",
+    "ano": "1971",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Emiradense_de_Futebol"
+  },
+  {
+    "nome": "Seleção do Iraque",
+    "descricao": "Conhecida por sua resiliência, participou da Copa do Mundo de 1986 e venceu a Copa Asiática de 2007 em circunstâncias difíceis.",
+    "ano": "1948",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Iraquiana_de_Futebol"
+  },
+  {
+    "nome": "Seleção do Haiti",
+    "descricao": "Única equipe caribenha, além de Cuba, a participar de uma Copa do Mundo antes de 1974, estreando no torneio em 1974.",
+    "ano": "1924",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Haitiana_de_Futebol"
+  },
+  {
+    "nome": "Seleção da Bolívia",
+    "descricao": "Participante histórica da CONMEBOL e da Copa do Mundo (1930, 1950 e 1994), notável por sua força jogando na altitude de La Paz.",
+    "ano": "1925",
+    "link": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Boliviana_de_Futebol"
+  }
+]
